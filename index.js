@@ -2,7 +2,7 @@
 const reversString = () => {
   const input = "hallo";
   const result = input.split("").reverse().join("");
-  // console.log(result)
+  console.log(result);
 };
 reversString();
 
@@ -11,7 +11,7 @@ const vowels = (str) => {
   const vowel = "aeiouAEIOU";
   const filter = str.split("").filter((v) => vowel.includes(v));
   const result = filter.length;
-  // console.log(result)
+  console.log(result);
 };
 vowels("WeAreHadi");
 
@@ -19,7 +19,7 @@ vowels("WeAreHadi");
 const palindrome = (str) => {
   const reverse = str.split("").reverse().join("");
   const result = str === reverse;
-  // console.log(result)
+  console.log(result);
 };
 palindrome("madam");
 
@@ -32,7 +32,7 @@ const maxNumber = (num) => {
       max = n;
     }
   }
-  // console.log(max)
+  console.log(max);
 };
 maxNumber(number);
 
@@ -45,7 +45,7 @@ const duplicateNumber = (array) => {
       nonDuplicate.push(arr);
     }
   }
-  // console.log(nonDuplicate)
+  console.log(nonDuplicate);
 };
 duplicateNumber(array);
 
@@ -56,7 +56,7 @@ const sumOfNumbers = (numbers) => {
   for (const s of numbers) {
     sum = sum + s;
   }
-  // console.log(sum)
+  console.log(sum);
 };
 sumOfNumbers(numbers);
 
@@ -69,7 +69,7 @@ const evenNumber = (evenNum) => {
       even.push(e);
     }
   }
-  // console.log(even)
+  console.log(even);
 };
 evenNumber(evenNum);
 
@@ -83,7 +83,7 @@ const capitalize = (cap) => {
     capitalLetter.push(uppercase);
   }
   const result = capitalLetter.join(" ");
-  // console.log(result)
+  console.log(result);
 };
 capitalize("hallo world");
 
@@ -93,11 +93,9 @@ const factorialNumber = (n) => {
   for (i = 1; i <= n; i++) {
     result = result * i;
   }
-  // console.log(result)
+  console.log(result);
 };
 factorialNumber(4);
-
-
 
 // JS Problem - 10
 const pingPong = (n) => {
